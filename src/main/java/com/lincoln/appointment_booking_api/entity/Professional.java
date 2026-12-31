@@ -33,7 +33,9 @@ public class Professional {
         this.name = name;
     }
 
-    // getters y setters (id solo getter)
+    public Long getId(){
+        return id;
+    }
 
     public String getName() {
         return name;

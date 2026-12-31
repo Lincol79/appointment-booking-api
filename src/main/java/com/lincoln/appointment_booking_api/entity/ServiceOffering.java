@@ -36,6 +36,9 @@ public class ServiceOffering {
         this.price = price;
     }
 
+    public Long getId(){
+        return id;
+    }
     public String getName() {
         return name;
     }
@@ -75,4 +78,5 @@ public class ServiceOffering {
     public void setActive(boolean active) {
         this.active = active;
     }
+
 }
